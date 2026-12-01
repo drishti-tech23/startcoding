@@ -1,0 +1,5 @@
+expense_id,date,category,description,amount
+1,2026-11-29,Food,Lunch,150.0
+2,2026-11-29,Travel,Bus ticket,40.0
+3,2026-12-01,Shopping,Notebook,120.0
+4,2026-12-01,Travel,"bus,shopping and hotel stay",90.0
